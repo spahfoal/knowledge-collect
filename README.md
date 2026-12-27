@@ -90,3 +90,7 @@ export KNOWLEDGE_VAULT="$HOME/notes"
 | `skills/knowledge-collect/scripts/verify.py` | 다른 모델로 대조 |
 | `skills/knowledge-collect/scripts/relate.py` | 조각끼리 잇기 |
 | `skills/knowledge-collect/scripts/attach.py` | 이미 있는 노트에 붙이기 |
+
+## 라이선스
+
+[MIT](LICENSE)
